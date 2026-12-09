@@ -1,0 +1,23 @@
+version: 3
+
+telemetry:
+  scope: "off"
+
+project:
+  id: ami-devx-code-pipeline-compuware-scm-downloader-plugin
+  name: AMI-DevX-Code-Pipeline-Compuware-Scm-Downloader-Plugin
+  team: AMI-DevX-Code-Pipeline-Team
+  url: https://github.com/jenkinsci/compuware-scm-downloader-plugin
+  releaseGroup:
+    name: AMI-DevX-Code-Pipeline
+    release: "2.2.1"
+
+targets:
+  only:
+    - type: maven
+      path: .
+
+vendoredDependencies:
+  licenseScanPathFilters:
+    exclude:
+      - "**/test/**"
